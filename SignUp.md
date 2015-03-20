@@ -1,4 +1,4 @@
-* #SignUp
+#SignUp
 
 ##MCV
 ##Model
