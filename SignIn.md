@@ -31,8 +31,8 @@ view_signin: a form for signIn with the following fields
 * check box for remember me (login with cookie option)
 view_signin: uses [SessionsStyleSheet](https://github.com/Sabrout/Kenllen/blob/signup_view/app/assets/stylesheets/sessions.scss)
 view_signup: [view_signup](https://github.com/Sabrout/Kenllen/blob/signup_view/app/views/sessions/view_signin.html.erb)
-##Models
-###User
+## Models
+### User
 Has the following validations
 non of the following can be blank
 * first name: Maximum length is 12 chars
