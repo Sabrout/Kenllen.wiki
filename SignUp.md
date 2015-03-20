@@ -1,6 +1,6 @@
-#****SignUp
+#SignUp
 
-##****MCV
+##MCV
 ##Model
 [UserModel](https://github.com/Sabrout/Kenllen/blob/signup/app/models/user.rb)
 ##Controller
@@ -9,7 +9,7 @@
 [SessionsHelper](https://github.com/Sabrout/Kenllen/blob/signup/app/helpers/sessions_helper.rb)
 ##Views:
 [SignUp View](https://github.com/Sabrout/Kenllen/blob/signup/app/views/sessions/view_signup.html.erb)
-#****In-depth
+#In-depth
 ##Controller
 ###Methods Available 
 ####Public Methods
