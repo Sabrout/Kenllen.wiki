@@ -1,7 +1,7 @@
 #MCV
-##* Model
+##+ Model
 [UserModel](https://github.com/Sabrout/Kenllen/blob/signup/app/models/user.rb)
-##Controller
+## Controller
 [SessionController](https://github.com/Sabrout/Kenllen/blob/signup/app/controllers/sessions_controller.rb)
 ##Helper
 [SessionsHelper](https://github.com/Sabrout/Kenllen/blob/signup/app/helpers/sessions_helper.rb)
