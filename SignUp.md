@@ -21,5 +21,6 @@ user_params: methods used for security purposes.
 None Used
 ##Views
 view_signup: uses [SessionsStyleSheet](https://github.com/Sabrout/Kenllen/blob/signup_view/app/assets/stylesheets/sessions.scss)
+view_signup: [view_signup](https://github.com/Sabrout/Kenllen/blob/signup_view/app/views/sessions/view_signup.html.erb)
 ##Models
 
