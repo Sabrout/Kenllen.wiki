@@ -6,7 +6,7 @@
 
 1. [Sign Up](https://github.com/Sabrout/Kenllen/wiki/SignUp)
 2. Sign In
-3. Create Shop
+3. [Create Shop] (https://github.com/Sabrout/Kenllen/wiki/Create-Shop)
 4. Handle Shop
 5. Create Item
 6. Handle Item
