@@ -1,4 +1,4 @@
-#_** Welcome to the Knellen wiki!**_
+#_Welcome to the Knellen wiki!_
 
 Overview
 
