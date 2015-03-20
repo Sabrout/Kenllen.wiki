@@ -1,7 +1,7 @@
 # MCV
 ## Model
-##* Controller
+*## Controller
 
-##* Helper
+*## Helper
 
-##* View
+*## View
