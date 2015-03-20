@@ -1,4 +1,4 @@
-#SignUp
+* #SignUp
 
 ##MCV
 ##Model
@@ -22,13 +22,13 @@ None Used
 ##Views
 #view_signup
 view_signup: a form for signup with the following fields
-*First Name 
-*Last Name
-*User Name
-*Password
-*Password Confirmation
-*Email
-*Email Confirmation
-*Phone
+* First Name 
+* Last Name
+* User Name
+* Password
+* Password Confirmation
+* Email
+* Email Confirmation
+* Phone
 view_signup: uses [SessionsStyleSheet](https://github.com/Sabrout/Kenllen/blob/signup_view/app/assets/stylesheets/sessions.scss)
 view_signup: [view_signup](https://github.com/Sabrout/Kenllen/blob/signup_view/app/views/sessions/view_signup.html.erb)
