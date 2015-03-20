@@ -13,13 +13,13 @@
 ##Controller
 ###Methods Available 
 ####Public Methods
-****create: Creates A User Model.
-****view_signup: Generates a sign up form.
+create: Creates A User Model.
+view_signup: Generates a sign up form.
 ####Private Methods
-****user_params: methods used for security purposes.
+user_params: methods used for security purposes.
 ##Helper
-****None Used
+None Used
 ##Views
-****view_signup: uses [SessionsStyleSheet](https://github.com/Sabrout/Kenllen/blob/signup_view/app/assets/stylesheets/sessions.scss)
+view_signup: uses [SessionsStyleSheet](https://github.com/Sabrout/Kenllen/blob/signup_view/app/assets/stylesheets/sessions.scss)
 ##Models
 
