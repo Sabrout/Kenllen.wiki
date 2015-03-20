@@ -1,10 +1,10 @@
 #_Welcome to the Knellen wiki!_
 
-Overview
+[Overview](https://github.com/Sabrout/Kenllen/wiki/Overview)
 
 ### _Current Feautures:_
 
-1. Sign Up
+1. [Sign Up](https://github.com/Sabrout/Kenllen/wiki/SignUp)
 2. Sign In
 3. Create Shop
 4. Handle Shop
