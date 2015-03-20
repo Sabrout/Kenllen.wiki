@@ -1,8 +1,8 @@
-###_** Welcome to the Knellen wiki!**_
+#_** Welcome to the Knellen wiki!**_
 
 Overview
 
-# _Current Feautures:_
+### _Current Feautures:_
 
 1. Sign Up
 2. Sign In
