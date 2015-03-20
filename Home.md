@@ -8,5 +8,5 @@
 2. [Sign In](https://github.com/Sabrout/Kenllen/wiki/SignIn)
 3. [Create Shop] (https://github.com/Sabrout/Kenllen/wiki/Create-Shop)
 4. Handle Shop
-5. Create Item
+5. [Create Item](https://github.com/Sabrout/Kenllen/wiki/Item)
 6. Handle Item
