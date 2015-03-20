@@ -18,7 +18,7 @@ user_params: methods used for security purposes (allow specific fields to be acc
 ##Helper
 None Used
 ##Views
-#view_signup
+###view_signup
 view_signup: a form for signup with the following fields
 * First Name 
 * Last Name
