@@ -9,3 +9,4 @@
 3. [Create Shop] (https://github.com/Sabrout/Kenllen/wiki/Create-Shop)
 4. Handle Shop
 5. [Create & Handle Item](https://github.com/Sabrout/Kenllen/wiki/Item)
+6. [Order Through Shopping Cart](https://github.com/Sabrout/Kenllen/wiki/Item)
